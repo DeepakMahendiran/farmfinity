@@ -4,8 +4,8 @@ WORKDIR /app
 COPY . .
 RUN mvn clean package -DskipTests
 
-# Run stage using a lightweight OpenJDK 17 runtime
-FROM openjdk:17-jdk-slim
+# Run stage using the official eclipse-temurin Java 17 JRE
+FROM eclipse-temurin:17-jre
 WORKDIR /app
 COPY --from=build /app/target/backend-1.0.0.jar app.jar
 EXPOSE 8080
