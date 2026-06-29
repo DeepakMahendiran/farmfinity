@@ -1,0 +1,138 @@
+/* CSS Variables - Premium Agricultural Palette */
+:root {
+  --primary: #2e7d32;       /* Forest Green */
+  --primary-light: #e8f5e9; /* Mint Mist */
+  --secondary: #8d6e63;     /* Earth Clay */
+  --dark-loam: #3e2723;     /* Rich Loam */
+  --accent: #fbc02d;        /* Golden Straw */
+  --text-dark: #212529;
+  --text-muted: #6c757d;
+  --bg-light: #f8f9fa;
+  --bg-glass: rgba(255, 255, 255, 0.85);
+  --border-glass: rgba(255, 255, 255, 0.2);
+  --shadow-premium: 0 8px 32px 0 rgba(31, 38, 135, 0.08);
+  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+  color: var(--dark-loam);
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  margin: 0;
+  padding: 0;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-premium);
+  border-radius: 16px;
+}
+
+/* Premium Card hover animations */
+.product-card-premium {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+  transition: var(--transition-smooth);
+}
+
+.product-card-premium:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(46, 125, 50, 0.12);
+}
+
+/* Micro-animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Buttons */
+.btn-primary-custom {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+
+.btn-primary-custom:hover {
+  background-color: #1b5e20;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+}
+
+.btn-outline-custom {
+  background-color: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: var(--transition-smooth);
+}
+
+.btn-outline-custom:hover {
+  background-color: var(--primary-light);
+  transform: translateY(-2px);
+}
+
+/* Leaflet Map Styles */
+.leaflet-container {
+  border-radius: 16px;
+  box-shadow: var(--shadow-premium);
+}
+
+/* AI Chat Styling */
+.chat-bubble-user {
+  background-color: var(--primary);
+  color: white;
+  border-radius: 18px 18px 2px 18px;
+  padding: 12px 18px;
+  max-width: 75%;
+}
+
+.chat-bubble-bot {
+  background-color: white;
+  border-radius: 18px 18px 18px 2px;
+  padding: 12px 18px;
+  max-width: 75%;
+  border: 1px solid #e0e0e0;
+}
+
+/* Footer Hover Effects */
+.hover-success {
+  transition: var(--transition-smooth);
+}
+.hover-success:hover {
+  color: #2e7d32 !important;
+}
+.hover-success-text {
+  transition: var(--transition-smooth);
+}
+.hover-success-text:hover {
+  color: #81c784 !important;
+  padding-left: 4px;
+}

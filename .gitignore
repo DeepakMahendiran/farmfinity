@@ -1,0 +1,25 @@
+# Portable environments
+jdk-portable/
+maven-portable/
+node-portable/
+
+# Java / Maven
+**/target/
+**/*.class
+.mvn/
+**/uploads/
+
+# Node / React
+**/node_modules/
+**/dist/
+.env
+.env.local
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
